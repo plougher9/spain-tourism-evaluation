@@ -50,7 +50,7 @@
       "source": "Eurostat HICP, all-items, annual average index",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
       "unit": "annual HICP index (rebasing does not affect 2019-ratio deflation)",
-      "refreshed_utc": "2026-12-15T07:04:27+00:00"
+      "refreshed_utc": "2026-12-21T19:27:07+00:00"
     },
     "current_account_eur": {
       "observations": [
@@ -102,7 +102,7 @@
       "source": "Eurostat BPM6 annual current-account balance",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_c6_a/default/table",
       "unit": "€ billion",
-      "refreshed_utc": "2026-12-15T07:04:27+00:00"
+      "refreshed_utc": "2026-12-21T19:27:07+00:00"
     },
     "services_balance_eur": {
       "observations": [
@@ -140,21 +140,21 @@
         },
         {
           "period": "2023",
-          "value": 92.499
+          "value": 92.244
         },
         {
           "period": "2024",
-          "value": 100.205
+          "value": 102.218
         },
         {
           "period": "2025",
-          "value": 113.48
+          "value": 115.371
         }
       ],
       "source": "Eurostat BPM6 international trade in services (total), balance",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
       "unit": "€ billion",
-      "refreshed_utc": "2026-12-15T07:04:27+00:00"
+      "refreshed_utc": "2026-12-21T19:27:07+00:00"
     },
     "goods_balance_eur": {
       "observations": [
@@ -206,10 +206,10 @@
       "source": "Eurostat BPM6 annual goods trade balance (BoP basis)",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_c6_a/default/table",
       "unit": "€ billion",
-      "refreshed_utc": "2026-12-15T07:04:27+00:00"
+      "refreshed_utc": "2026-12-21T19:27:07+00:00"
     }
   },
   "errors": {},
-  "last_attempt_utc": "2026-12-15T07:04:27+00:00",
-  "last_successful_refresh_utc": "2026-12-15T07:04:27+00:00"
+  "last_attempt_utc": "2026-12-21T19:27:07+00:00",
+  "last_successful_refresh_utc": "2026-12-21T19:27:07+00:00"
 }
