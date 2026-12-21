@@ -1,5 +1,5 @@
 {
-  "last_successful_refresh_utc": "2026-12-15T05:18:34+00:00",
+  "last_successful_refresh_utc": "2026-12-21T17:58:28+00:00",
   "series": {
     "gdp_growth": {
       "observations": [
@@ -194,7 +194,7 @@
       ],
       "source": "Eurostat · namq_10_gdp",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table",
-      "refreshed_utc": "2026-12-15T05:18:34+00:00",
+      "refreshed_utc": "2026-12-21T17:58:28+00:00",
       "latest_observation": "2026-Q3"
     },
     "travel_balance": {
@@ -237,16 +237,16 @@
         },
         {
           "period": "2024",
-          "value": 68.19
+          "value": 68.548
         },
         {
           "period": "2025",
-          "value": 70.46
+          "value": 72.031
         }
       ],
       "source": "Eurostat · bop_its6_det",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
-      "refreshed_utc": "2026-12-15T05:18:34+00:00",
+      "refreshed_utc": "2026-12-21T17:58:28+00:00",
       "latest_observation": "2025"
     },
     "current_account": {
@@ -438,7 +438,7 @@
       ],
       "source": "Eurostat · tipsbp41",
       "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tipsbp41/default/table",
-      "refreshed_utc": "2026-12-15T05:18:34+00:00",
+      "refreshed_utc": "2026-12-21T17:58:28+00:00",
       "latest_observation": "2026-Q2"
     },
     "arrivals": {
@@ -978,7 +978,7 @@
       ],
       "source": "INE · FRONTUR",
       "source_url": "https://www.ine.es/dyngs/INEbase/en/operacion.htm?c=Estadistica_C&cid=1254736176996&idp=1254735576863",
-      "refreshed_utc": "2026-12-15T05:18:34+00:00",
+      "refreshed_utc": "2026-12-21T17:58:28+00:00",
       "latest_observation": "2026-10"
     },
     "spending": {
@@ -1518,7 +1518,7 @@
       ],
       "source": "INE · EGATUR",
       "source_url": "https://www.ine.es/dyngs/INEbase/en/operacion.htm?c=Estadistica_C&cid=1254736177002&idp=1254735576863",
-      "refreshed_utc": "2026-12-15T05:18:34+00:00",
+      "refreshed_utc": "2026-12-21T17:58:28+00:00",
       "latest_observation": "2026-10"
     },
     "tourism_gdp": {
@@ -1557,22 +1557,26 @@
         },
         {
           "period": "2023",
-          "value": 12.4
+          "value": 12.6
         },
         {
           "period": "2024",
-          "value": 12.6
+          "value": 13.5
+        },
+        {
+          "period": "2025",
+          "value": 13.6
         }
       ],
       "source": "INE · Tourism Satellite Account",
       "source_url": "https://www.ine.es/consul/serie.do?L=1&d=true&s=DCE89",
-      "refreshed_utc": "2026-12-15T05:18:34+00:00",
-      "latest_observation": "2024"
+      "refreshed_utc": "2026-12-21T17:58:28+00:00",
+      "latest_observation": "2025"
     }
   },
   "errors": {},
-  "last_attempt_utc": "2026-12-15T05:18:34+00:00",
-  "last_partial_refresh_utc": "2026-12-15T05:18:34+00:00",
+  "last_attempt_utc": "2026-12-21T17:58:28+00:00",
+  "last_partial_refresh_utc": "2026-12-21T17:58:28+00:00",
   "updated_this_run": [
     "arrivals",
     "spending",
